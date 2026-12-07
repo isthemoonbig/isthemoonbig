@@ -1,4 +1,4 @@
-<sub>ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ[main](https://github/iwanttoheIp)ㅤㅤㅤㅤㅤㅤ[prns.cc](https://pronouns.cc/LIFTEDSOUL)ㅤㅤㅤㅤㅤㅤㅤ[ata](https://youoweme.atabook.org)</sub>
+<sub>ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ[main](https://github/iwanttoheIp)ㅤㅤㅤㅤㅤㅤ[prns.cc](https://pronouns.cc/LIFTEDSOUL)ㅤㅤㅤㅤㅤㅤㅤ[ata](https://youoweme.atabook.org)</sub>
 
 ㅤ
 
